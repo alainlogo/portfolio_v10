@@ -3,7 +3,7 @@ import alpin from "../img/alpin1.jpg";
 import talentissim from "../img/tl3.jpg";
 import stella from "../img/stella.jpg";
 import atout from "../img/st.jpg";
-import studio218 from "../img/studio218.jpg";
+import studio218 from "../img/studio218-laptop.jpg";
 
 export const EMAIL = "alaindev54@gmail.com";
 
@@ -55,25 +55,25 @@ export const experience = [
     type: "Property software",
     image: neo,
     description:
-      "Neootem makes property management software for real estate professionals, built with Vue.js.",
+      "Neootem makes property management software for real estate professionals.",
   },
   {
-    company: "AlpinStore / PIM",
+    company: "AlpinStore",
     role: "Web developer",
     period: "2022",
     type: "E-commerce",
     image: alpin,
     description:
-      "AlpinStore sells mountain sports gear online. Its PIM keeps the whole product catalogue in one place and feeds the online store.",
+      "AlpinStore sells mountain sports gear online.",
   },
   {
     company: "Talentissim",
     role: "Web developer",
     period: "2022",
-    type: "Service",
+    type: "Recruitment firm",
     image: talentissim,
     description:
-      "Talentissim is a service company. Its website presents what it offers and lets new clients get in touch.",
+      "Talentissim is a recruitment firm. Its website presents its services and lets companies and candidates get in touch.",
   },
   {
     company: "Stella Green",

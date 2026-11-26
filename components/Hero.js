@@ -124,7 +124,7 @@ export default function Hero() {
         {/* The lanyard badge drops in after the counter and is pulled back up
             as the hero scrolls away. */}
         <motion.div className="hero_badge" style={{ y: badgeY }}>
-          <Badge ready={ready} reduce={reduce} anchorX={narrow ? 0.5 : 0.56} />
+          <Badge ready={ready} reduce={reduce} photo="/alain-logo.webp" anchorX={narrow ? 0.5 : 0.56} />
         </motion.div>
 
         <div className="hero_heading">
@@ -141,10 +141,10 @@ export default function Hero() {
           </motion.div>
           <h1 className="hero_title">
             <motion.span style={{ x: xLeft }} className="hero_row">
-              <Line text="Creative" delay={0} ready={ready} />
+              <Line text="Interface" delay={0} ready={ready} />
             </motion.span>{" "}
             <motion.span style={{ x: xRight }} className="hero_row hero_row--right">
-              <Line text="developer" delay={0.12} ready={ready} />
+              <Line text="builder" delay={0.12} ready={ready} />
             </motion.span>
           </h1>
         </div>

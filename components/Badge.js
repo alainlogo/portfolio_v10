@@ -83,8 +83,10 @@ function drawFront(ctx, w, h, fonts, photo) {
 
   ctx.fillStyle = CARD_TEXT;
   ctx.font = `800 60px ${fonts.display}`;
-  ctx.fillText("web", w / 2, 718);
-  ctx.fillText("developer", w / 2, 774);
+  // Centred between the photo (ends at 625) and the rule near the bottom.
+  ctx.textBaseline = "middle";
+  ctx.fillText("developer", w / 2, (625 + h - 86) / 2);
+  ctx.textBaseline = "alphabetic";
 
   ctx.fillStyle = "rgba(0,0,0,0.2)";
   ctx.fillRect(48, h - 86, w - 96, 2);
