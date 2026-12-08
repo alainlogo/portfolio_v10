@@ -40,7 +40,7 @@ export const techStack = [
 export const experience = [
   {
     company: "Studio218",
-    role: "Front-end developer",
+    role: "Full-stack developer",
     period: "2026 — now",
     type: "Web agency",
     current: true,
@@ -50,7 +50,7 @@ export const experience = [
   },
   {
     company: "Neootem",
-    role: "Front-end developer",
+    role: "Full-stack developer",
     period: "2024",
     type: "Property software",
     image: neo,
@@ -59,7 +59,7 @@ export const experience = [
   },
   {
     company: "AlpinStore",
-    role: "Web developer",
+    role: "Full-stack developer",
     period: "2022",
     type: "E-commerce",
     image: alpin,
@@ -68,7 +68,7 @@ export const experience = [
   },
   {
     company: "Talentissim",
-    role: "Web developer",
+    role: "Full-stack developer",
     period: "2022",
     type: "Recruitment firm",
     image: talentissim,
@@ -77,7 +77,7 @@ export const experience = [
   },
   {
     company: "Stella Green",
-    role: "Web developer",
+    role: "Full-stack developer",
     period: "2021",
     type: "E-commerce",
     image: stella,
@@ -86,7 +86,7 @@ export const experience = [
   },
   {
     company: "Atout Beauté",
-    role: "Web developer",
+    role: "Full-stack developer",
     period: "2021",
     type: "E-commerce",
     image: atout,
